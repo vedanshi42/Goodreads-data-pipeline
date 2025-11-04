@@ -1,0 +1,1 @@
+-- Example analytical queries (placeholder)
