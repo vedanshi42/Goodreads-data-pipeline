@@ -1,8 +1,0 @@
-# CI pipeline placeholder
-name: CI
-on: [push]
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo "CI placeholder"

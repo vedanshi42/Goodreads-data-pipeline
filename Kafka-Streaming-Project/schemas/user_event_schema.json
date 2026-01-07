@@ -1,0 +1,7 @@
+{
+  "user_id": "string",
+  "event_type": "string",
+  "content_id": "string",
+  "device": "string",
+  "event_time": "string"
+}

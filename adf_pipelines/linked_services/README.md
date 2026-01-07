@@ -1,1 +1,0 @@
-ADF linked services JSONs.

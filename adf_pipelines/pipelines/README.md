@@ -1,1 +1,0 @@
-ADF pipelines exported JSONs should be placed here.

@@ -1,1 +1,0 @@
-ADF triggers definitions.

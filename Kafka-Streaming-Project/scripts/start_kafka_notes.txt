@@ -1,0 +1,8 @@
+1. Start Zookeeper
+   zookeeper-server-start.bat config\zookeeper.properties
+
+2. Start Kafka Broker
+   kafka-server-start.bat config\server.properties
+
+3. Create Topic
+   kafka-topics.bat --create --topic user_events --bootstrap-server localhost:9092

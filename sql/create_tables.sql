@@ -1,1 +1,0 @@
--- DDL: create tables (placeholder)
